@@ -1,0 +1,4 @@
+2026-07-06 09:22:03 [INFO] [PG-SVC001] ログイン成功 login_id=manager user_id=1 role_id=1
+2026-07-06 09:22:54 [WARNING] [PG-SVC001] ログイン失敗 login_id=manager reason=パスワード不一致
+2026-07-06 09:23:12 [INFO] [PG-SVC001] ログイン成功 login_id=manager user_id=1 role_id=1
+2026-07-06 09:23:20 [INFO] [PG-SVC001] ログイン成功 login_id=manager user_id=1 role_id=1
