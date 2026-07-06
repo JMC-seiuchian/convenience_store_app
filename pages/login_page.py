@@ -65,6 +65,10 @@ def apply_login_style():
             font-size: 21px;
             font-weight: 800;
             letter-spacing: 1px;
+
+
+
+            
         }
 
         /*
