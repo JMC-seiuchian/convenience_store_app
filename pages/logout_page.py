@@ -29,6 +29,10 @@ def apply_logout_style():
             color: #222222;
             margin-top: 8px;
             margin-bottom: 14px;
+
+
+
+            
         }
 
         .logout-sub-message {
